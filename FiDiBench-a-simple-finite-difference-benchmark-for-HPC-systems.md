@@ -1,4 +1,6 @@
-Welcome to the fidibench wiki!
+Welcome to the FiDiBench wiki!
+
+## Overview 
 
 Benchmarking high performance computers (HPC) can be challenging. Most benchmarks either involve code 
 that is not representative of the types of physics and engineering codes that typically run on HPC, or they 
@@ -8,5 +10,19 @@ FiDiBench aims at providing test code that lies somewhere in between on this spe
 operation in applied to an N-dimensional field. The memory access patterns are similar to those 
 found in finite difference, volume, or element codes. Yet the code is simple enough not to be affected 
 by I/O or other perturbations. It does one thing and only one thing.
+
+## Getting started 
+
+You will need: (1) a c++ compiler, (2) the Message Passing Library MPI, and (3) CMake to be installed on your system. To compile the code type
+
+    cmake .
+    make 
+
+## Examples
+
+## Creating your own tests
+
+## Final words
+
 
 
