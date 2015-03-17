@@ -19,10 +19,14 @@ You will need:
  * MPI
  * CMake 
 
-to be installed on your system. To compile the code type
+to be installed on your system. 
+
+On a UNIX system (eg Linux or Mac OS X), type
 
     cmake .
     make 
+
+in the top directory.
 
 ### Examples
 
