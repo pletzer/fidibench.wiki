@@ -14,9 +14,11 @@ by I/O or other perturbations. It does one thing and only one thing.
 ## Getting started 
 
 You will need:
+
  * a c++ compiler
  * MPI
  * CMake 
+
 to be installed on your system. To compile the code type
 
     cmake .
