@@ -16,7 +16,7 @@ by I/O or other perturbations. It does one thing and only one thing.
 You will need:
 
  * a C++ compiler
- * MPI
+ * MPI-2 
  * CMake 
 
 to be installed on your system. 
