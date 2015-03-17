@@ -48,8 +48,7 @@ The following picture was obtained by running
 
     mpiexec -n 8 ./laplacian -numCells 128 -numDims 3 -vtk
 
-![Result of mpiexec -n 8 ./laplacian -numCells 128 -numDims 3 -vtk](https://github.com/pletzer/fidibench/tree/master/pictures/128Cube.png)
-
+![2x2x2 domain decomposition](https://github.com/pletzer/fidibench/tree/master/pictures/128Cube.png)
 
 ### Creating your own tests
 
