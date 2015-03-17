@@ -51,7 +51,7 @@ The following picture was obtained by running
 ![2x2x2 domain decomposition](https://github.com/pletzer/fidibench/tree/master/pictures/128Cube.png)
 
 ![](https://github.com/github/training-kit/blob/master/images/professortocat.png)
-
+![](https://github.com/pletzer/fidibench/blob/master/pictures/EightProcs128Cube.png)
 
 ### Creating your own tests
 
