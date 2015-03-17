@@ -1,6 +1,6 @@
 Welcome to the FiDiBench wiki!
 
-# Overview 
+### Overview 
 
 Benchmarking high performance computers (HPC) can be challenging. Most benchmarks either involve code 
 that is not representative of the types of physics and engineering codes that typically run on HPC, or they 
@@ -11,7 +11,7 @@ operation in applied to an N-dimensional field. The memory access patterns are s
 found in finite difference, volume, or element codes. Yet the code is simple enough not to be affected 
 by I/O or other perturbations. It does one thing and only one thing.
 
-# Getting started 
+### Getting started 
 
 You will need:
 
@@ -24,9 +24,9 @@ to be installed on your system. To compile the code type
     cmake .
     make 
 
-# Examples
+### Examples
 
-# Creating your own tests
+### Creating your own tests
 
 # Final words
 
