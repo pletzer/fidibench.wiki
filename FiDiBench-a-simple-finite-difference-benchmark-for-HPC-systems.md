@@ -13,7 +13,11 @@ by I/O or other perturbations. It does one thing and only one thing.
 
 ## Getting started 
 
-You will need: (1) a c++ compiler, (2) the Message Passing Library MPI, and (3) CMake to be installed on your system. To compile the code type
+You will need:
+ * a c++ compiler
+ * MPI
+ * CMake 
+to be installed on your system. To compile the code type
 
     cmake .
     make 
