@@ -50,6 +50,9 @@ The following picture was obtained by running
 
 ![2x2x2 domain decomposition](https://github.com/pletzer/fidibench/tree/master/pictures/128Cube.png)
 
+![](https://github.com/github/training-kit/blob/master/images/professortocat.png)
+
+
 ### Creating your own tests
 
 FiDiBench makes it easy to add new tests based on different stencils. In principle, the user defines the stencil by filling in an std::map object in the driver and the size of the halo windows will adjust automatically, although this part of the code has gone through very little testing at this point. Please send requests for help (pletzer at psu dot edu) if you encounter issues.
