@@ -30,7 +30,7 @@ in the top directory.
 
 ### Examples
 
-Currently the only test program is {laplacian}, which applies a finite difference Laplace stencil to input data. A N-dimensional domain decomposition is applied. For simplicity, the same number of cells is applied along each axis. The discretization stencil requires access to neighbouring cell values, these can be in the same sub-domain or reside on neighbouring sub-domains in which case data must be sent from a remote node to the local MPI rank. One-side "get" communication is utilized to to access the remote data. 
+Currently the only test program is laplacian, which applies a finite difference Laplace stencil to input data. A N-dimensional domain decomposition is applied. For simplicity, the same number of cells is applied along each axis. The discretization stencil requires access to neighbouring cell values, these can be in the same sub-domain or reside on neighbouring sub-domains in which case data must be sent from a remote node to the local MPI rank. One-side "get" communication is utilized to to access the remote data. 
 
 ### Creating your own tests
 
