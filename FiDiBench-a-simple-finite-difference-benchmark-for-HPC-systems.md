@@ -7,7 +7,7 @@ that is not representative of the types of physics and engineering codes that ty
 are overly complex, making it difficult to understand and interpret performance measurements.
 
 FiDiBench aims at providing test code that lies somewhere in between on this spectrum. A finite difference
-operation in applied to an N-dimensional field. The memory access patterns are similar to those 
+operation in applied to an N-dimensional field. The memory access patterns are therefore similar to those 
 found in finite difference, volume, or element codes. Yet the code is simple enough not to be affected 
 by I/O or other perturbations. It does one thing and only one thing.
 
