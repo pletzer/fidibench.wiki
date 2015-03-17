@@ -38,7 +38,7 @@ To run the test type
 
 which will run a default case using 8000 cells in two dimensions. 
 
-![](https://github.com/pletzer/fidibench/pictures/128Cube.png)
+![](https://github.com/pletzer/fidibench/tree/master/pictures/128Cube.png)
 
 The number of cells and dimensions can be adjusted, type 
 
