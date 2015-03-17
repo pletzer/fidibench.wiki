@@ -48,10 +48,7 @@ The following picture was obtained by running
 
     mpiexec -n 8 ./laplacian -numCells 128 -numDims 3 -vtk
 
-![2x2x2 domain decomposition](https://github.com/pletzer/fidibench/tree/master/pictures/128Cube.png)
-
-![](https://github.com/github/training-kit/blob/master/images/professortocat.png)
-![](https://github.com/pletzer/fidibench/blob/master/pictures/EightProcs128Cube.png)
+![Your browser is unable to see the result of running on 8 processes, 2x2x2 domain decomposition, 128 cells](https://github.com/pletzer/fidibench/blob/master/pictures/EightProcs128Cube.png)
 
 ### Creating your own tests
 
