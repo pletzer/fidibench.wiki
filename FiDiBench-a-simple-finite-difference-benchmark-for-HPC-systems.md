@@ -44,8 +44,11 @@ The number of cells and dimensions can be adjusted, type
 
 for a full list of options.
 
-The following picture was obtained by running `mpiexec -n 8 ./laplacian -numCells 128 -numDims 3 -vtk`
-![mpiexec -n 8 ./laplacian -numCells 128 -numDims 3 -vtk](https://github.com/pletzer/fidibench/tree/master/pictures/128Cube.png)
+The following picture was obtained by running 
+
+    mpiexec -n 8 ./laplacian -numCells 128 -numDims 3 -vtk
+
+![Result of mpiexec -n 8 ./laplacian -numCells 128 -numDims 3 -vtk](https://github.com/pletzer/fidibench/tree/master/pictures/128Cube.png)
 
 
 ### Creating your own tests
