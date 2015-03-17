@@ -36,7 +36,11 @@ To run the test type
 
     mpiexec -n <numProcs> ./laplacian
 
-which will run a default case using 8000 cells in two dimensions. The number of cells and dimensions can be adjusted, type 
+which will run a default case using 8000 cells in two dimensions. 
+
+![](https://github.com/pletzer/fidibench/pictures/128Cube.png)
+
+The number of cells and dimensions can be adjusted, type 
 
     ./laplacian -h 
 
